@@ -37,3 +37,4 @@
 2025-09-16 10:42:28.274 [warning] RequestStore#acceptReply was called without receiving a matching request 58
 2025-09-16 10:42:28.274 [warning] RequestStore#acceptReply was called without receiving a matching request 59
 2025-09-16 10:42:28.275 [warning] RequestStore#acceptReply was called without receiving a matching request 60
+2025-09-16 10:54:06.182 [info] [127.0.0.1][fd000e8a][ExtensionHostConnection] The client has reconnected.
