@@ -1,0 +1,53 @@
+2025-09-16 10:32:37.638 [info] Extension host with pid 1887 started
+2025-09-16 10:32:37.638 [error] Error: EEXIST: file already exists, open '/home/student_00_ad8761f00438/.codeoss/data/User/workspaceStorage/55e9f317/vscode.lock'
+2025-09-16 10:32:37.638 [info] Lock '/home/student_00_ad8761f00438/.codeoss/data/User/workspaceStorage/55e9f317/vscode.lock': Could not acquire lock, checking if the file is stale.
+2025-09-16 10:32:37.645 [info] Lock '/home/student_00_ad8761f00438/.codeoss/data/User/workspaceStorage/55e9f317/vscode.lock': The lock does not look stale, elapsed: 658 ms, giving up.
+2025-09-16 10:32:37.954 [info] ExtensionService#_doActivateExtension google.geminicodeassist, startup: false, activationEvent: 'onView:cloudcode.gemini.chatView'
+2025-09-16 10:32:37.957 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-09-16 10:32:37.958 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-09-16 10:32:37.960 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-09-16 10:32:37.963 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-09-16 10:32:40.688 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-09-16 10:32:40.699 [info] Lock '/home/student_00_ad8761f00438/.codeoss/data/User/workspaceStorage/55e9f317-1/vscode.lock': Lock acquired.
+2025-09-16 10:32:41.221 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-09-16 10:32:41.222 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-09-16 10:32:41.429 [info] ExtensionService#_doActivateExtension google.cloud-shell, startup: false, activationEvent: 'onCommand:cloudshell.isAuthorized'
+2025-09-16 10:32:41.530 [info] Eager extensions activated
+2025-09-16 10:32:41.531 [info] ExtensionService#_doActivateExtension EditorConfig.EditorConfig, startup: false, activationEvent: 'onStartupFinished'
+2025-09-16 10:32:41.532 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-16 10:32:41.532 [info] ExtensionService#_doActivateExtension google.gemini-cli-vscode-ide-companion, startup: false, activationEvent: 'onStartupFinished'
+2025-09-16 10:32:41.533 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-16 10:32:42.173 [info] ExtensionService#_doActivateExtension googlecloudtools.cloudcode, startup: false, activationEvent: 'onStartupFinished'
+2025-09-16 10:37:28.580 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-09-16 10:39:36.665 [warning] [Decorations] CAPPING events from decorations provider vscode.git 4141
+2025-09-16 10:39:37.670 [warning] [Decorations] CAPPING events from decorations provider vscode.git 4141
+2025-09-16 10:40:14.060 [warning] [Decorations] CAPPING events from decorations provider vscode.git 4141
+2025-09-16 10:40:15.099 [warning] [Decorations] CAPPING events from decorations provider vscode.git 4141
+2025-09-16 10:40:15.105 [error] Error: Failed to execute git
+    at t.Git._exec (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:168257)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at t.Git.exec (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:167376)
+    at V.exec (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:173050)
+    at V.handleCommitError (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:181685)
+    at V.commit (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:181195)
+    at /google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:292279
+    at O.retryRun (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:308493)
+    at O.run (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:308097)
+    at O.commit (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:291961)
+    at file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/github/dist/extension.js:2:177233
+2025-09-16 10:42:12.037 [warning] [Decorations] CAPPING events from decorations provider vscode.git 4141
+2025-09-16 10:42:26.734 [info] ExtensionService#_doActivateExtension golang.go, startup: false, activationEvent: 'onDebugInitialConfigurations'
+2025-09-16 10:42:26.735 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onDebugInitialConfigurations'
+2025-09-16 10:42:26.736 [info] ExtensionService#_doActivateExtension ms-vscode.js-debug, startup: false, activationEvent: 'onDebugInitialConfigurations'
+2025-09-16 10:42:26.736 [info] ExtensionService#_doActivateExtension vscjava.vscode-java-debug, startup: false, activationEvent: 'onDebugInitialConfigurations'
+2025-09-16 10:42:27.633 [error] Error: spawn /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python-env-tools/bin/pet ENOENT
+    at Process.ChildProcess._handle.onexit (node:internal/child_process:285:19)
+    at onErrorNT (node:internal/child_process:483:16)
+    at processTicksAndRejections (node:internal/process/task_queues:90:21)
+2025-09-16 10:42:36.071 [info] ExtensionService#_doActivateExtension vscode.debug-server-ready, startup: false, activationEvent: 'onDebugResolve'
+2025-09-16 10:44:31.610 [warning] [Decorations] CAPPING events from decorations provider vscode.git 5902
+2025-09-16 10:44:36.794 [warning] [Decorations] CAPPING events from decorations provider vscode.git 5902
+2025-09-16 10:44:58.328 [warning] [Decorations] CAPPING events from decorations provider vscode.git 5902
+2025-09-16 10:45:21.313 [warning] [Decorations] CAPPING events from decorations provider vscode.git 10204
+2025-09-16 10:45:28.017 [warning] [Decorations] CAPPING events from decorations provider vscode.git 12711
+2025-09-16 10:45:44.049 [warning] [Decorations] CAPPING events from decorations provider vscode.git 10951

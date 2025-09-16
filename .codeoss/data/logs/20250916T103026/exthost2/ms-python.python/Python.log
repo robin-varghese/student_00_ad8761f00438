@@ -1,0 +1,38 @@
+2025-09-16 10:42:28.343 [warning] Dir "/home/student_00_ad8761f00438/.pixi/envs" is not watchable (directory does not exist)
+2025-09-16 10:42:28.343 [info] Starting Environment refresh
+2025-09-16 10:42:28.343 [info] Searching for interpreters in posix paths locator
+2025-09-16 10:42:28.343 [info] Searching for pyenv environments
+2025-09-16 10:42:28.343 [info] Searching for conda environments
+2025-09-16 10:42:28.343 [info] Searching for global virtual environments
+2025-09-16 10:42:28.343 [info] Searching for custom virtual environments
+2025-09-16 10:42:28.343 [info] pyenv is not installed
+2025-09-16 10:42:28.343 [info] Finished searching for pyenv environments: 60 milliseconds
+2025-09-16 10:42:28.343 [info] Finished searching for custom virtual envs: 60 milliseconds
+2025-09-16 10:42:28.343 [info] > conda info --json
+2025-09-16 10:42:28.343 [info] > hatch env show --json
+2025-09-16 10:42:28.343 [info] cwd: .
+2025-09-16 10:42:28.343 [info] > pyenv which python
+2025-09-16 10:42:28.343 [info] cwd: .
+2025-09-16 10:42:28.343 [info] Finished searching for global virtual envs: 146 milliseconds
+2025-09-16 10:42:28.352 [info] Found: /bin/python --> /bin/python3.12
+2025-09-16 10:42:28.362 [info] Found: /bin/python3 --> /bin/python3.12
+2025-09-16 10:42:28.362 [info] Found: /bin/python3.12 --> /bin/python3.12
+2025-09-16 10:42:28.408 [info] Found: /usr/bin/python --> /usr/bin/python3.12
+2025-09-16 10:42:28.409 [info] Found: /usr/bin/python3 --> /usr/bin/python3.12
+2025-09-16 10:42:28.411 [info] Found: /usr/bin/python3.12 --> /usr/bin/python3.12
+2025-09-16 10:42:28.476 [info] Finished searching for interpreters in posix paths locator: 358 milliseconds
+2025-09-16 10:42:28.476 [info] > /bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2025-09-16 10:42:28.519 [info] > /usr/bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2025-09-16 10:42:28.519 [info] Environments refresh paths discovered (event): 421 milliseconds
+2025-09-16 10:42:28.519 [info] Environments refresh paths discovered: 421 milliseconds
+2025-09-16 10:42:28.640 [info] Environments refresh finished (event): 542 milliseconds
+2025-09-16 10:42:28.671 [info] Environment refresh took 570 milliseconds
+2025-09-16 10:42:28.919 [info] Python interpreter path: /bin/python
+2025-09-16 10:42:35.352 [info] Starting Jedi language server for student_00_ad8761f00438.
+2025-09-16 10:44:33.434 [info] > ./.venv/bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2025-09-16 10:44:33.434 [info] Environments refresh paths discovered: 174 milliseconds
+2025-09-16 10:44:33.635 [info] Environments refresh finished (event): 375 milliseconds
+2025-09-16 10:44:44.095 [info] Discover tests for workspace name: student_00_ad8761f00438 - uri: /home/student_00_ad8761f00438
+2025-09-16 10:44:44.096 [info] Python interpreter path: ./.venv/bin/python
+2025-09-16 10:44:45.155 [info] Starting Jedi language server for student_00_ad8761f00438.
+2025-09-16 10:47:02.805 [info] Discover tests for workspace name: student_00_ad8761f00438 - uri: /home/student_00_ad8761f00438/finoptiagent-hack/pyproject.toml

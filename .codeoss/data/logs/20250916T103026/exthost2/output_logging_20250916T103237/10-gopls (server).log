@@ -1,0 +1,22 @@
+[Info  - 10:42:29 AM] 2025/09/16 10:42:29 Created View (#1)
+	directory=/home/student_00_ad8761f00438
+	view_type="AdHoc"
+	root_dir="file:///home/student_00_ad8761f00438"
+	go_version="go version go1.25.1 linux/amd64"
+	build_flags=[]
+	env={GOOS:linux GOARCH:amd64 GOCACHE:/home/student_00_ad8761f00438/.cache/go-build GOMODCACHE:/home/student_00_ad8761f00438/gopath/pkg/mod GOPATH:/home/student_00_ad8761f00438/gopath:/google/gopath GOPRIVATE: GOFLAGS: GO111MODULE: GOTOOLCHAIN:auto GOROOT:/usr/local/go GoVersion:25 GoVersionOutput:go version go1.25.1 linux/amd64
+ ExplicitGOWORK: EffectiveGOPACKAGESDRIVER:}
+	env_overlay=[]
+
+[Info  - 10:42:30 AM] 2025/09/16 10:42:30 go/packages.Load #1
+	view_id="1"
+	snapshot=0
+	directory=/home/student_00_ad8761f00438
+	query=[./ builtin]
+	packages=2
+	duration=202.449401ms
+
+[Info  - 10:42:59 AM] 2025/09/16 10:42:59 background imports cache refresh starting
+
+[Info  - 10:42:59 AM] 2025/09/16 10:42:59 background refresh finished after 5.43091ms
+

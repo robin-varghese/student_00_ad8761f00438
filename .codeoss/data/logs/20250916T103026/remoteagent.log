@@ -1,0 +1,39 @@
+2025-09-16 10:30:26.286 [info] 
+
+
+
+
+2025-09-16 10:30:26.302 [info] Extension host agent started.
+2025-09-16 10:30:26.323 [info] Started initializing default profile extensions in extensions installation folder. file:///home/student_00_ad8761f00438/.codeoss/extensions
+2025-09-16 10:30:26.328 [info] ComputeTargetPlatform: linux-x64
+2025-09-16 10:30:26.342 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/student_00_ad8761f00438/.codeoss/extensions
+2025-09-16 10:30:27.677 [info] [127.0.0.1][5a1c062c][ExtensionHostConnection] New connection established.
+2025-09-16 10:30:27.678 [info] [127.0.0.1][6a1771a8][ManagementConnection] New connection established.
+2025-09-16 10:30:29.575 [info] [127.0.0.1][5a1c062c][ExtensionHostConnection] <1673> Launched Extension Host Process.
+2025-09-16 10:32:35.799 [info] [127.0.0.1][8cfc6205][ManagementConnection] New connection established.
+2025-09-16 10:32:35.851 [info] [127.0.0.1][fd000e8a][ExtensionHostConnection] New connection established.
+2025-09-16 10:32:35.857 [info] [127.0.0.1][fd000e8a][ExtensionHostConnection] <1887> Launched Extension Host Process.
+2025-09-16 10:32:37.374 [warning] RequestStore#acceptReply was called without receiving a matching request 37
+2025-09-16 10:32:37.374 [warning] RequestStore#acceptReply was called without receiving a matching request 38
+2025-09-16 10:32:37.374 [warning] RequestStore#acceptReply was called without receiving a matching request 39
+2025-09-16 10:32:37.375 [warning] RequestStore#acceptReply was called without receiving a matching request 40
+2025-09-16 10:32:37.375 [warning] RequestStore#acceptReply was called without receiving a matching request 41
+2025-09-16 10:32:37.375 [warning] RequestStore#acceptReply was called without receiving a matching request 42
+2025-09-16 10:32:37.375 [warning] RequestStore#acceptReply was called without receiving a matching request 43
+2025-09-16 10:32:37.375 [warning] RequestStore#acceptReply was called without receiving a matching request 44
+2025-09-16 10:32:37.375 [warning] RequestStore#acceptReply was called without receiving a matching request 45
+2025-09-16 10:32:37.375 [warning] RequestStore#acceptReply was called without receiving a matching request 46
+2025-09-16 10:32:37.375 [warning] RequestStore#acceptReply was called without receiving a matching request 47
+2025-09-16 10:32:37.375 [warning] RequestStore#acceptReply was called without receiving a matching request 48
+2025-09-16 10:42:28.273 [warning] RequestStore#acceptReply was called without receiving a matching request 49
+2025-09-16 10:42:28.274 [warning] RequestStore#acceptReply was called without receiving a matching request 50
+2025-09-16 10:42:28.274 [warning] RequestStore#acceptReply was called without receiving a matching request 51
+2025-09-16 10:42:28.274 [warning] RequestStore#acceptReply was called without receiving a matching request 52
+2025-09-16 10:42:28.274 [warning] RequestStore#acceptReply was called without receiving a matching request 53
+2025-09-16 10:42:28.274 [warning] RequestStore#acceptReply was called without receiving a matching request 54
+2025-09-16 10:42:28.274 [warning] RequestStore#acceptReply was called without receiving a matching request 55
+2025-09-16 10:42:28.274 [warning] RequestStore#acceptReply was called without receiving a matching request 56
+2025-09-16 10:42:28.274 [warning] RequestStore#acceptReply was called without receiving a matching request 57
+2025-09-16 10:42:28.274 [warning] RequestStore#acceptReply was called without receiving a matching request 58
+2025-09-16 10:42:28.274 [warning] RequestStore#acceptReply was called without receiving a matching request 59
+2025-09-16 10:42:28.275 [warning] RequestStore#acceptReply was called without receiving a matching request 60
