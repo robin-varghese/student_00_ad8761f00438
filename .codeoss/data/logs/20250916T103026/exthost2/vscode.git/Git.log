@@ -159,3 +159,15 @@ fatal: no email was given and auto-detection is disabled
 2025-09-16 10:55:22.911 [info] > git status -z -uall [178ms]
 2025-09-16 10:55:23.289 [info] > git check-ignore -v -z --stdin [27ms]
 2025-09-16 10:55:53.215 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [30560ms]
+2025-09-16 10:57:52.183 [info] > git config --get commit.template [3ms]
+2025-09-16 10:57:52.184 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-16 10:57:52.194 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-09-16 10:57:52.235 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [15ms]
+2025-09-16 10:57:52.344 [info] > git status -z -uall [144ms]
+2025-09-16 10:57:53.029 [info] > git check-ignore -v -z --stdin [13ms]
+2025-09-16 10:57:55.839 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [3425ms]
+2025-09-16 10:57:57.367 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-16 10:57:57.368 [info] > git config --get commit.template [10ms]
+2025-09-16 10:57:57.369 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-09-16 10:57:57.431 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [29ms]
+2025-09-16 10:57:57.518 [info] > git status -z -uall [142ms]

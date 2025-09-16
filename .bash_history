@@ -14,3 +14,5 @@ cd finoptiagent-hack/
 ls
 adk web
 ls
+git add .
+git commit -m 'base agent running'
